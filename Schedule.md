@@ -1,4 +1,4 @@
-Week
+Weekly Schedule
 --
 * Jan 4th  - Introduction & Welcome Back
 * Jan 11th - Setup Development Environment/Meet at Guidewire
